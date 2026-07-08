@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-groq
+python-dotenv
+requests
+typing_extensions
+pydantic
+truststore
+ipykernel
+streamlit
